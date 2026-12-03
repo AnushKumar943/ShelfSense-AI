@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   ShelfSense AI
+  </title>
+  <link href="/static/css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <aside>
+   <h1>
+    ◈ ShelfSense
+    <span style="color:#58e0c9">
+     AI
+    </span>
+   </h1>
+   <small>
+    RETAIL INTELLIGENCE
+   </small>
+   <button class="active" onclick="show('dashboard',this)">
+    Overview
+   </button>
+   <button onclick="show('scanner',this)">
+    AI shelf scanner
+   </button>
+   <button onclick="show('inventory',this)">
+    Inventory &amp; settings
+   </button>
+   <button onclick="show('forecast',this)">
+    Demand forecast
+   </button>
+   <button onclick="show('history',this)">
+    Scan history
+   </button>
+   <button onclick="show('business',this)">
+    Business impact
+   </button>
+  </aside>
+  <main>
+   <header>
+    <div>
+     <small>
+      OPERATIONS / STORE 01
+     </small>
+     <h2>
+      Retail intelligence workspace
+     </h2>
+    </div>
+    <span class="muted" id="model">
+    </span>
+   </header>
+   <div id="message" role="status">
+   </div>
+   <section class="active" id="dashboard">
+    <div class="grid" id="kpis">
+    </div>
+    <div class="panel">
+     <h3>
+      Shelf availability &amp; replenishment
+     </h3>
+     <div id="bars">
+     </div>
+    </div>
+    <div class="panel">
+     <h3>
+      Action center
+     </h3>
+     <div id="alerts">
+     </div>
+    </div>
+   </section>
+   <section id="scanner">
+    <div class="panel">
+     <h3>
+      Analyze a shelf
+     </h3>
+     <p class="muted">
+      Upload a photo or short MP4. Video uses the sampled frame with most detections; counts are never summed across frames.
+     </p>
+     <input accept="image/*,video/mp4" id="media" type="file"/>
+     <label>
+      Confidence
+      <input id="confidence" max="1" min="0.1" step="0.05" type="number" value="0.25"/>
+     </label>
+     <button onclick="scan()">
+      Run AI analysis
+     </button>
+     <button onclick="camera()">
+      Open camera
+     </button>
+     <button onclick="capture()">
+      Capture frame
+     </button>
+     <video autoplay="" hidden="" id="cam" playsinline="">
+     </video>
+     <p id="scanNote">
+     </p>
+     <img id="result"/>
+     <div id="counts"></div><div id="replenishment"></div>
+    </div>
+   </section>
+   <section id="inventory">
+    <div class="panel">
+     <h3>
+      Configure product / update stock
+     </h3>
+     <p class="muted">
+      Name must exactly match trained model class. Capacity means visible facing positions, not hidden stock.
+     </p>
+     <form id="product">
+      <input name="name" placeholder="Exact class name" required=""/>
+      <input min="1" name="capacity" placeholder="Facing capacity" required="" type="number"/>
+      <input min="0" name="warehouse" placeholder="Warehouse units" required="" type="number"/>
+      <input max="100" min="0" name="threshold" required="" type="number" value="40"/>
+      <input min="0" name="price" placeholder="Price INR" required="" step=".01" type="number"/>
+      <button>
+       Save product
+      </button>
+     </form>
+    </div>
+
+    <div class="panel scroll">
+     <h3>
+      Inventory snapshot
+     </h3>
+     <div id="table">
+     </div>
+     <p>
+      <a class="btn" href="/api/report/pdf">
+       PDF report
+      </a>
+      <a class="btn" href="/api/report/xlsx">
+       Excel report
+      </a>
+     </p>
+    </div>
+   </section>
+   <section id="forecast">
+    <div class="panel">
+     <h3>
+      Predictive demand
+     </h3>
+     <p class="muted">
+      Upload CSV: name,day,units. At least 21 consecutive daily records per product. Sample data is synthetic.
+     </p>
+     <input accept=".csv" id="sales" type="file"/>
+     <button onclick="forecast()">
+      Import &amp; forecast
+     </button>
+     <div id="predictions">
+     </div>
+    </div>
+   </section>
+   <section id="history">
+    <div class="panel scroll">
+     <h3>
+      Recent scans
+     </h3>
+     <div id="logs">
+     </div>
+    </div>
+   </section>
+   <section id="business">
+    <div class="panel">
+     <h3>
+      Potential business impact
+     </h3>
+     <p class="muted">
+      Scenario estimates, not measured savings or profit.
+     </p>
+     <label>
+      Manual minutes/day
+      <input id="manual" type="number" value="90"/>
+     </label>
+     <label>
+      AI minutes/day
+      <input id="auto" type="number" value="20"/>
+     </label>
+     <label>
+      Hourly labour cost ₹
+      <input id="wage" type="number" value="120"/>
+     </label>
+     <label>
+      Potential monthly sales ₹
+      <input id="salesvalue" type="number" value="1000000"/>
+     </label>
+     <label>
+      Stockout loss %
+      <input id="loss" type="number" value="5"/>
+     </label>
+     <label>
+      Recovery %
+      <input id="recovery" type="number" value="40"/>
+     </label>
+     <button onclick="impact()">
+      Calculate
+     </button>
+     <div class="grid" id="impact">
+     </div>
+    </div>
+   </section>
+  </main>
+  <script defer="True" src="/static/js/app.js?v=auto1">
+  </script>
+ </body>
+</html>

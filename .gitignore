@@ -1,0 +1,52 @@
+# Training datasets
+additional_datasets/
+combined_dataset/
+dataset/
+shelf_dataset/
+
+# Training and evaluation outputs
+training/
+runs/
+evaluation/
+predictions/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Backup files
+app_backup.py
+*.bak
+
+# Base pretrained model
+/yolov8n.pt
+
+# Local database
+inventory.db
+inventory.db-journal
+inventory.db-wal
+inventory.db-shm
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+flask
+ultralytics
+opencv-python
+pillow
+numpy
+pandas
+scikit-learn
+openpyxl
+reportlab

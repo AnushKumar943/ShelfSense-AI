@@ -1,0 +1,525 @@
+=================================================================
+SHELFSENSE AI - DATASET INSPECTION
+=================================================================
+Total datasets found: 8
+
+=================================================================
+DATASET 1: dataset
+=================================================================
+Number of classes: 33
+
+CLASS NAMES:
+  0: Coke 325ml
+  1: Coke 510ml
+  2: Coke Zero 510 ml
+  3: Coke Zero x Pack 325ml
+  4: Coke Zero325ml
+  5: Coke x Pack 325ml
+  6: Est CocoMansi x Pack 325ml
+  7: Est Cola x Pack 325ml
+  8: Est Grape Berry x Pack 325ml
+  9: Fanta Dang Manao Soda 500ml
+  10: Fanta Grape 325ml
+  11: Fanta Grape 500ml
+  12: Fanta Grape x Pack 325ml
+  13: Fanta Mixed Fruit 325ml
+  14: Fanta Mixed Fruit x Pack325ml
+  15: Fanta Orange 325ml
+  16: Fanta Orange 500ml
+  17: Fanta Orange x Pack 325ml
+  18: Fanta Strawberry 325ml
+  19: Mini Coke Zero x Pack 180ml
+  20: Mini Coke x Pack 180ml
+  21: Pepsi 325ml
+  22: Pepsi 410ml
+  23: Pepsi 550ml
+  24: Pepsi UME 325ml
+  25: Pepsi UME x Pack 325ml
+  26: Pepsi Zero 325ml
+  27: Pepsi x Pack 245ml
+  28: Pepsi x Pack 325ml
+  29: Pepsi x Pack 330ml
+  30: Sprite 325ml
+  31: Sprite 500ml
+  32: Sprite Zero 500 ml
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 3348
+    Annotations: 4128
+    Empty labels: 15
+    Missing labels: 0
+
+  VALID:
+    Images: 307
+    Annotations: 310
+    Empty labels: 1
+    Missing labels: 0
+
+  TEST:
+    Images: 137
+    Annotations: 140
+    Empty labels: 0
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  Coke 325ml: 45
+  Coke 510ml: 45
+  Coke Zero 510 ml: 252
+  Coke Zero x Pack 325ml: 276
+  Coke Zero325ml: 18
+  Coke x Pack 325ml: 555
+  Est CocoMansi x Pack 325ml: 260
+  Est Cola x Pack 325ml: 262
+  Est Grape Berry x Pack 325ml: 256
+  Fanta Dang Manao Soda 500ml: 9
+  Fanta Grape 325ml: 18
+  Fanta Grape 500ml: 6
+  Fanta Grape x Pack 325ml: 256
+  Fanta Mixed Fruit 325ml: 12
+  Fanta Mixed Fruit x Pack325ml: 299
+  Fanta Orange 325ml: 18
+  Fanta Orange 500ml: 6
+  Fanta Orange x Pack 325ml: 258
+  Fanta Strawberry 325ml: 18
+  Mini Coke Zero x Pack 180ml: 242
+  Mini Coke x Pack 180ml: 265
+  Pepsi 325ml: 3
+  Pepsi 410ml: 12
+  Pepsi 550ml: 12
+  Pepsi UME 325ml: 3
+  Pepsi UME x Pack 325ml: 273
+  Pepsi Zero 325ml: 3
+  Pepsi x Pack 245ml: 247
+  Pepsi x Pack 325ml: 246
+  Pepsi x Pack 330ml: 258
+  Sprite 325ml: 3
+  Sprite 500ml: 12
+  Sprite Zero 500 ml: 130
+
+ANNOTATION FORMATS:
+  Bounding boxes: 364
+  Segmentation polygons: 4214
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 3792
+  Total annotations: 4578
+
+=================================================================
+DATASET 2: Beverage Detection.v3i.yolov8
+=================================================================
+Number of classes: 23
+
+CLASS NAMES:
+  0: Coke 325ml x 6
+  1: Coke Zero 325ml x 6
+  2: Est CocoMansi 325ml x 1
+  3: Est CocoMansi 325ml x 6
+  4: Est Cola 325ml x 1
+  5: Est Cola 325ml x 6
+  6: Est Grape Berry 325ml x 1
+  7: Est Grape Berry 325ml x 6
+  8: Fanta Dang Manao Soda 500mlx 1
+  9: Fanta Grape 325ml x 6
+  10: Fanta Mixed Fruit 325ml x 1
+  11: Fanta Mixed Fruit 325ml x 6
+  12: Fanta Orange 325ml x 1
+  13: Fanta Orange 325ml x 6
+  14: Fanta Orange 500ml x 1
+  15: Mini Coke 180ml x 8
+  16: Mini Coke Zero 180ml x 8
+  17: Pepsi 245ml x 1
+  18: Pepsi 245ml x 6
+  19: Pepsi 325ml x 1
+  20: Pepsi 325ml x 6
+  21: Pepsi 330ml x 6
+  22: Pepsi UME 325ml x 6
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 759
+    Annotations: 759
+    Empty labels: 0
+    Missing labels: 0
+
+  VALID:
+    Images: 219
+    Annotations: 219
+    Empty labels: 0
+    Missing labels: 0
+
+  TEST:
+    Images: 106
+    Annotations: 106
+    Empty labels: 0
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  Coke 325ml x 6: 23
+  Coke Zero 325ml x 6: 11
+  Est CocoMansi 325ml x 1: 100
+  Est CocoMansi 325ml x 6: 16
+  Est Cola 325ml x 1: 100
+  Est Cola 325ml x 6: 14
+  Est Grape Berry 325ml x 1: 99
+  Est Grape Berry 325ml x 6: 13
+  Fanta Dang Manao Soda 500mlx 1: 100
+  Fanta Grape 325ml x 6: 11
+  Fanta Mixed Fruit 325ml x 1: 99
+  Fanta Mixed Fruit 325ml x 6: 14
+  Fanta Orange 325ml x 1: 100
+  Fanta Orange 325ml x 6: 14
+  Fanta Orange 500ml x 1: 100
+  Mini Coke 180ml x 8: 10
+  Mini Coke Zero 180ml x 8: 15
+  Pepsi 245ml x 1: 100
+  Pepsi 245ml x 6: 13
+  Pepsi 325ml x 1: 100
+  Pepsi 325ml x 6: 10
+  Pepsi 330ml x 6: 10
+  Pepsi UME 325ml x 6: 12
+
+ANNOTATION FORMATS:
+  Bounding boxes: 1084
+  Segmentation polygons: 0
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 1084
+  Total annotations: 1084
+
+=================================================================
+DATASET 3: beverages.v6i.yolov8
+=================================================================
+Number of classes: 19
+
+CLASS NAMES:
+  0: Coca-Cola 1500ml PET
+  1: Coca-Cola 2250ml PET
+  2: Coca-Cola 250ml Glass
+  3: Coca-Cola 250ml PET
+  4: Coca-Cola 500ml PET
+  5: Coca-Cola 750ml PET
+  6: Coca-Cola Zero 250ml Glass
+  7: Fanta Apple 500ml PET
+  8: Fanta Orange 2250ml PET
+  9: Fanta Orange 250ml Glass
+  10: Fanta Orange 700ml PET
+  11: Pepsi 2250ml PET
+  12: Pepsi 250ml PET
+  13: Pepsi 700ml PET
+  14: Sprite 2250ml PET
+  15: Sprite 250ml Glass
+  16: Sprite 750ml PET
+  17: Thums Up 250ml PET
+  18: Thums Up 250ml glass
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 239
+    Annotations: 37
+    Empty labels: 205
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  Coca-Cola 1500ml PET: 1
+  Coca-Cola 2250ml PET: 3
+  Coca-Cola 250ml Glass: 7
+  Coca-Cola 250ml PET: 1
+  Coca-Cola 500ml PET: 2
+  Coca-Cola 750ml PET: 1
+  Coca-Cola Zero 250ml Glass: 3
+  Fanta Apple 500ml PET: 1
+  Fanta Orange 2250ml PET: 1
+  Fanta Orange 250ml Glass: 3
+  Fanta Orange 700ml PET: 2
+  Pepsi 2250ml PET: 1
+  Pepsi 250ml PET: 2
+  Pepsi 700ml PET: 1
+  Sprite 2250ml PET: 1
+  Sprite 250ml Glass: 1
+  Sprite 750ml PET: 1
+  Thums Up 250ml PET: 3
+  Thums Up 250ml glass: 2
+
+ANNOTATION FORMATS:
+  Bounding boxes: 36
+  Segmentation polygons: 1
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 239
+  Total annotations: 37
+
+=================================================================
+DATASET 4: Coca Cola Bottle.v14i.yolov8
+=================================================================
+Number of classes: 5
+
+CLASS NAMES:
+  0: Cola Bottle-Ideal-
+  1: Defect Found -- label_defect
+  2: Defect Found -- no_cap
+  3: Defect Found--cap_not_closed
+  4: Defect Found--low_liquid_level
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 944
+    Annotations: 928
+    Empty labels: 123
+    Missing labels: 0
+
+  VALID:
+    Images: 161
+    Annotations: 170
+    Empty labels: 9
+    Missing labels: 0
+
+  TEST:
+    Images: 80
+    Annotations: 87
+    Empty labels: 5
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  Cola Bottle-Ideal-: 418
+  Defect Found -- label_defect: 90
+  Defect Found -- no_cap: 162
+  Defect Found--cap_not_closed: 138
+  Defect Found--low_liquid_level: 377
+
+ANNOTATION FORMATS:
+  Bounding boxes: 840
+  Segmentation polygons: 345
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 1185
+  Total annotations: 1185
+
+=================================================================
+DATASET 5: Empty shelf detection.v1i.yolov8
+=================================================================
+Number of classes: 3
+
+CLASS NAMES:
+  0: -
+  1: missing
+  2: product
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 1199
+    Annotations: 182813
+    Empty labels: 0
+    Missing labels: 0
+
+  VALID:
+    Images: 257
+    Annotations: 41135
+    Empty labels: 0
+    Missing labels: 0
+
+  TEST:
+    Images: 403
+    Annotations: 58713
+    Empty labels: 0
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  -: 1
+  missing: 10072
+  product: 272588
+
+ANNOTATION FORMATS:
+  Bounding boxes: 282661
+  Segmentation polygons: 0
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 1859
+  Total annotations: 282661
+
+=================================================================
+DATASET 6: Empty Shelves.v1i.yolov8
+=================================================================
+Number of classes: 1
+
+CLASS NAMES:
+  0: Empty
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 211
+    Annotations: 820
+    Empty labels: 1
+    Missing labels: 0
+
+  VALID:
+    Images: 28
+    Annotations: 100
+    Empty labels: 0
+    Missing labels: 0
+
+  TEST:
+    Images: 129
+    Annotations: 530
+    Empty labels: 4
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  Empty: 1450
+
+ANNOTATION FORMATS:
+  Bounding boxes: 1177
+  Segmentation polygons: 273
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 368
+  Total annotations: 1450
+
+=================================================================
+DATASET 7: master_dataset_coke.v9i.yolov8
+=================================================================
+Number of classes: 13
+
+CLASS NAMES:
+  0: Can
+  1: Coca-Cola-20oz
+  2: Coca-Cola-Glass
+  3: Coca-Cola-Vanilla-Soda-20-Fl-Oz
+  4: Coca-Cola-Zero-20-Oz
+  5: Dasani-20oz
+  6: Diet-Coke-20oz
+  7: Fanta-Orange-20oz
+  8: Fanta-Pineapple-20oz
+  9: Smartwater-Original-20oz
+  10: Sprite-20oz
+  11: Sprite-Chill-20-fl-oz
+  12: other-Brand-Bottle
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 3537
+    Annotations: 85857
+    Empty labels: 0
+    Missing labels: 0
+
+  VALID:
+    Images: 200
+    Annotations: 3599
+    Empty labels: 0
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  Can: 5619
+  Coca-Cola-20oz: 21222
+  Coca-Cola-Glass: 10627
+  Coca-Cola-Vanilla-Soda-20-Fl-Oz: 380
+  Coca-Cola-Zero-20-Oz: 616
+  Dasani-20oz: 595
+  Diet-Coke-20oz: 5119
+  Fanta-Orange-20oz: 10032
+  Fanta-Pineapple-20oz: 1147
+  Smartwater-Original-20oz: 497
+  Sprite-20oz: 6356
+  Sprite-Chill-20-fl-oz: 607
+  other-Brand-Bottle: 26639
+
+ANNOTATION FORMATS:
+  Bounding boxes: 89456
+  Segmentation polygons: 0
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 3737
+  Total annotations: 89456
+
+=================================================================
+DATASET 8: smart-shelf.v8i.yolov8
+=================================================================
+Number of classes: 16
+
+CLASS NAMES:
+  0: 7UP
+  1: Coca Cola
+  2: Fanta
+  3: Mountain Dew
+  4: Pepsi
+  5: Sprite
+  6: coca-cola-bottle
+  7: coco cola can
+  8: kurkure
+  9: lays
+  10: monster can
+  11: pepsi bottle
+  12: pepsi can
+  13: pringles
+  14: redbull
+  15: sprite bottle
+
+SPLIT INFORMATION:
+
+  TRAIN:
+    Images: 190
+    Annotations: 3491
+    Empty labels: 0
+    Missing labels: 0
+
+  VALID:
+    Images: 17
+    Annotations: 383
+    Empty labels: 0
+    Missing labels: 0
+
+  TEST:
+    Images: 16
+    Annotations: 228
+    Empty labels: 0
+    Missing labels: 0
+
+ANNOTATIONS PER CLASS:
+  7UP: 52
+  Coca Cola: 989
+  Fanta: 201
+  Mountain Dew: 552
+  Pepsi: 741
+  Sprite: 674
+  coca-cola-bottle: 158
+  coco cola can: 56
+  kurkure: 169
+  lays: 191
+  monster can: 8
+  pepsi bottle: 40
+  pepsi can: 21
+  pringles: 193
+  redbull: 20
+  sprite bottle: 37
+
+ANNOTATION FORMATS:
+  Bounding boxes: 3832
+  Segmentation polygons: 270
+  Invalid annotations: 0
+
+DATASET SUMMARY:
+  Total images: 223
+  Total annotations: 4102
+
+=================================================================
+FINAL SUMMARY
+=================================================================
+Total datasets: 8
+Total images: 12487
+Total annotations: 384553
+
+Inspection completed successfully.
